@@ -2,6 +2,14 @@
 
 Estimated effort: 1-1.5 days
 
+## Status
+
+- Completed on 2026-04-03.
+- Validated with both WhatIf and non-WhatIf execution against workspace `law-sentinel` in resource group `Sentinel`.
+- Non-WhatIf run produced:
+	- `artifacts/parser-export/parser-inventory.json`
+	- `artifacts/parser-export/parser-summary.json`
+
 ## Tasks
 
 1. Scaffold export script with parameters, logging, and auth.
@@ -24,3 +32,10 @@ Estimated effort: 1-1.5 days
 
 - Script can authenticate and list all parser-backed saved searches reliably.
 - No write operations are performed.
+
+## Completion Evidence
+
+- Authenticated successfully to Azure and retrieved saved searches.
+- Pagination and parser filtering executed successfully.
+- WhatIf run completed with expected dry-run output.
+- Non-WhatIf run completed and wrote inventory/summary artifacts.

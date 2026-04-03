@@ -1,0 +1,73 @@
+{
+  "pathMode": "Absolute",
+  "relativePathBase": "",
+  "stagedPath": "/workspaces/Sentinel-As-Code/artifacts/parser-export/validation/drift-sim-8270e3172d034118b18d6e202c372cc0/staged",
+  "repoParsersPath": "/workspaces/Sentinel-As-Code/artifacts/parser-export/validation/drift-sim-8270e3172d034118b18d6e202c372cc0/repo",
+  "totals": {
+    "totalAliases": 3,
+    "missingInRepo": 0,
+    "missingInWorkspace": 0,
+    "changed": 1,
+    "unchanged": 2
+  },
+  "items": [
+    {
+      "functionAlias": "MyCustomFirewall",
+      "status": "changed",
+      "stagedCount": 2,
+      "repoCount": 2,
+      "stagedPaths": [
+        "/workspaces/Sentinel-As-Code/artifacts/parser-export/validation/drift-sim-8270e3172d034118b18d6e202c372cc0/staged/Parsers/MyCustomFirewall.2.yaml",
+        "/workspaces/Sentinel-As-Code/artifacts/parser-export/validation/drift-sim-8270e3172d034118b18d6e202c372cc0/staged/Parsers/MyCustomFirewall.yaml"
+      ],
+      "repoPaths": [
+        "/workspaces/Sentinel-As-Code/artifacts/parser-export/validation/drift-sim-8270e3172d034118b18d6e202c372cc0/repo/Parsers/MyCustomFirewall.2.yaml",
+        "/workspaces/Sentinel-As-Code/artifacts/parser-export/validation/drift-sim-8270e3172d034118b18d6e202c372cc0/repo/Parsers/MyCustomFirewall.yaml"
+      ],
+      "stagedHashes": [
+        "4e3362c225a5012422bb757a7b46219bfde1b4eb89609caa4c67489b381d2e26",
+        "63e5bf684d3129e0e63f60e98197f1585110c5edd84b4165c420ca0c1dfc55fa"
+      ],
+      "repoHashes": [
+        "63e5bf684d3129e0e63f60e98197f1585110c5edd84b4165c420ca0c1dfc55fa",
+        "b8de6f77826cdd0b1593574860755b9fd0ec5aa6d35c819d50daf1ae48bdef53"
+      ]
+    },
+    {
+      "functionAlias": "ThreatIntelIndicatorsv2",
+      "status": "unchanged",
+      "stagedCount": 1,
+      "repoCount": 1,
+      "stagedPaths": [
+        "/workspaces/Sentinel-As-Code/artifacts/parser-export/validation/drift-sim-8270e3172d034118b18d6e202c372cc0/staged/Microsoft Sentinel Parser/ThreatIntelIndicatorsv2.yaml"
+      ],
+      "repoPaths": [
+        "/workspaces/Sentinel-As-Code/artifacts/parser-export/validation/drift-sim-8270e3172d034118b18d6e202c372cc0/repo/Microsoft Sentinel Parser/ThreatIntelIndicatorsv2.yaml"
+      ],
+      "stagedHashes": [
+        "663a0f37041b1598808fff8005c1a7e0c743e0b2b61abb8ef8d87b3c823f997a"
+      ],
+      "repoHashes": [
+        "663a0f37041b1598808fff8005c1a7e0c743e0b2b61abb8ef8d87b3c823f997a"
+      ]
+    },
+    {
+      "functionAlias": "UbiquitiAuditEvent",
+      "status": "unchanged",
+      "stagedCount": 1,
+      "repoCount": 1,
+      "stagedPaths": [
+        "/workspaces/Sentinel-As-Code/artifacts/parser-export/validation/drift-sim-8270e3172d034118b18d6e202c372cc0/staged/Microsoft Sentinel Parser/UbiquitiAuditEvent.yaml"
+      ],
+      "repoPaths": [
+        "/workspaces/Sentinel-As-Code/artifacts/parser-export/validation/drift-sim-8270e3172d034118b18d6e202c372cc0/repo/Microsoft Sentinel Parser/UbiquitiAuditEvent.yaml"
+      ],
+      "stagedHashes": [
+        "717b64c8e3024eec98d8cfaf38c8a2b65ffb685a5b98d7b83ae54fdd34776db0"
+      ],
+      "repoHashes": [
+        "717b64c8e3024eec98d8cfaf38c8a2b65ffb685a5b98d7b83ae54fdd34776db0"
+      ]
+    }
+  ]
+}

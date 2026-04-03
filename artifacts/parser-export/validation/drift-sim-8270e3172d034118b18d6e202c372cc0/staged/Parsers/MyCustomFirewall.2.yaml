@@ -1,0 +1,10 @@
+id: 'MyCustomFirewall'
+name: 'My Custom Firewall Parser'
+description: |
+  Exported from Microsoft Sentinel workspace function 'MyCustomFirewall'.
+category: 'Parsers'
+functionAlias: 'MyCustomFirewall'
+query: |
+  CommonSecurityLog | where DeviceVendor == 'MyFirewall' | extend Action = DeviceAction, SourceIP = DeviceCustomIPv6Address1
+
+# drift-simulation-single-delta

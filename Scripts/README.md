@@ -1,5 +1,68 @@
 # Scripts
 
+## Parser Export and Drift Runbook
+
+The parser export flow is split into three scripts to keep responsibilities clear.
+
+### Export-Parsers.ps1 (Phase 1 + 2)
+
+Exports parser-backed saved searches from Sentinel and stages normalized parser YAML.
+
+#### Usage
+
+```powershell
+.\Export-Parsers.ps1 -ResourceGroup "<rg>" -Workspace "<workspace>"
+```
+
+#### Outputs
+
+- `artifacts/parser-export/parser-inventory.json`
+- `artifacts/parser-export/parser-summary.json`
+- `artifacts/parser-export/parser-phase2-summary.json`
+- `artifacts/parser-export/staged/Parsers/**`
+
+### Compare-ParserDrift.ps1 (Phase 3)
+
+Compares staged parser YAML against repo parser YAML by `functionAlias` and canonical hash, then emits drift reports.
+
+#### Usage
+
+```powershell
+.\Compare-ParserDrift.ps1
+```
+
+Relative path mode with optional rebasing:
+
+```powershell
+.\Compare-ParserDrift.ps1 -PathMode Relative -RelativePathBase "/rebased-root"
+```
+
+#### Outputs
+
+- `artifacts/parser-export/parser-drift-report.json`
+- `artifacts/parser-export/parser-drift-report.md`
+
+### Validate-ParserExport.ps1 (Phase 5)
+
+Runs validation/hardening checks (non-prod run, determinism, single-delta drift simulation, and scale/pagination evidence).
+
+#### Usage
+
+```powershell
+.\Validate-ParserExport.ps1 -ResourceGroup "<rg>" -Workspace "<workspace>"
+```
+
+Optional regression check execution (requires region):
+
+```powershell
+.\Validate-ParserExport.ps1 -ResourceGroup "<rg>" -Workspace "<workspace>" -Region "<region>" -IncludeRegressionCheck
+```
+
+#### Outputs
+
+- `artifacts/parser-export/validation/phase5-validation-summary.json`
+- `artifacts/parser-export/validation/phase5-validation-summary.md`
+
 ## Setup-ServicePrincipal.ps1
 
 One-time bootstrap script that grants the service principal all required Azure, Entra ID, and Microsoft Graph permissions needed for the pipeline to operate autonomously.

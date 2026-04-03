@@ -1,0 +1,70 @@
+{
+  "validationVersion": "phase5-v1",
+  "resourceGroup": "Sentinel",
+  "workspace": "law-sentinel",
+  "outputPath": "/workspaces/Sentinel-As-Code/artifacts/parser-export/validation",
+  "totals": {
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "total": 5
+  },
+  "steps": [
+    {
+      "name": "nonProdWorkspaceTest",
+      "status": "passed",
+      "startedUtc": "2026-04-03T13:43:27.7260777Z",
+      "durationSec": 2.276,
+      "details": {
+        "inventoryPath": "/workspaces/Sentinel-As-Code/artifacts/parser-export/parser-inventory.json",
+        "parserCount": 4,
+        "summaryPath": "/workspaces/Sentinel-As-Code/artifacts/parser-export/parser-summary.json"
+      }
+    },
+    {
+      "name": "determinismTest",
+      "status": "passed",
+      "startedUtc": "2026-04-03T13:43:30.0197628Z",
+      "durationSec": 7.452,
+      "details": {
+        "driftStable": true,
+        "stagedStable": true,
+        "driftFileCount": 4,
+        "stagedFileCount": 4
+      }
+    },
+    {
+      "name": "driftSingleDeltaSimulation",
+      "status": "passed",
+      "startedUtc": "2026-04-03T13:43:37.4729263Z",
+      "durationSec": 0.776,
+      "details": {
+        "missingInRepo": 0,
+        "simulationReportPath": "/workspaces/Sentinel-As-Code/artifacts/parser-export/validation/drift-sim-8270e3172d034118b18d6e202c372cc0/out/parser-drift-report.json",
+        "changed": 1,
+        "missingInWorkspace": 0
+      }
+    },
+    {
+      "name": "scaleAndPaginationEvidence",
+      "status": "passed",
+      "startedUtc": "2026-04-03T13:43:38.2501982Z",
+      "durationSec": 2.534,
+      "details": {
+        "savedSearchCount": 44,
+        "parserCount": 4,
+        "pageFetchCount": 1
+      }
+    },
+    {
+      "name": "regressionCheckNormalDeployPath",
+      "status": "passed",
+      "startedUtc": "2026-04-03T13:43:40.7852087Z",
+      "durationSec": 0.001,
+      "details": {
+        "skipped": true,
+        "reason": "IncludeRegressionCheck not set"
+      }
+    }
+  ]
+}

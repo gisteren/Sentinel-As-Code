@@ -1,0 +1,11 @@
+{
+  "exportedAtUtc": "2026-04-03T13:43:40.7030477Z",
+  "workspace": "law-sentinel",
+  "resourceGroup": "Sentinel",
+  "parserInputCount": 4,
+  "stagedWriteCount": 4,
+  "invalidCount": 0,
+  "stagingPath": "/workspaces/Sentinel-As-Code/artifacts/parser-export/staged/Parsers",
+  "validationIssues": [],
+  "mode": "Write"
+}

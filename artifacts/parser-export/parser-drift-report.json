@@ -1,0 +1,73 @@
+{
+  "pathMode": "Absolute",
+  "relativePathBase": "",
+  "stagedPath": "/workspaces/Sentinel-As-Code/artifacts/parser-export/staged/Parsers",
+  "repoParsersPath": "/workspaces/Sentinel-As-Code/Parsers",
+  "totals": {
+    "totalAliases": 4,
+    "missingInRepo": 3,
+    "missingInWorkspace": 1,
+    "changed": 0,
+    "unchanged": 0
+  },
+  "items": [
+    {
+      "functionAlias": "MyCustomFirewall",
+      "status": "missingInRepo",
+      "stagedCount": 2,
+      "repoCount": 0,
+      "stagedPaths": [
+        "/workspaces/Sentinel-As-Code/artifacts/parser-export/staged/Parsers/Parsers/MyCustomFirewall.2.yaml",
+        "/workspaces/Sentinel-As-Code/artifacts/parser-export/staged/Parsers/Parsers/MyCustomFirewall.yaml"
+      ],
+      "repoPaths": [],
+      "stagedHashes": [
+        "63e5bf684d3129e0e63f60e98197f1585110c5edd84b4165c420ca0c1dfc55fa",
+        "b8de6f77826cdd0b1593574860755b9fd0ec5aa6d35c819d50daf1ae48bdef53"
+      ],
+      "repoHashes": []
+    },
+    {
+      "functionAlias": "ThreatIntelIndicatorsv2",
+      "status": "missingInRepo",
+      "stagedCount": 1,
+      "repoCount": 0,
+      "stagedPaths": [
+        "/workspaces/Sentinel-As-Code/artifacts/parser-export/staged/Parsers/Microsoft Sentinel Parser/ThreatIntelIndicatorsv2.yaml"
+      ],
+      "repoPaths": [],
+      "stagedHashes": [
+        "663a0f37041b1598808fff8005c1a7e0c743e0b2b61abb8ef8d87b3c823f997a"
+      ],
+      "repoHashes": []
+    },
+    {
+      "functionAlias": "UbiquitiAuditEvent",
+      "status": "missingInRepo",
+      "stagedCount": 1,
+      "repoCount": 0,
+      "stagedPaths": [
+        "/workspaces/Sentinel-As-Code/artifacts/parser-export/staged/Parsers/Microsoft Sentinel Parser/UbiquitiAuditEvent.yaml"
+      ],
+      "repoPaths": [],
+      "stagedHashes": [
+        "717b64c8e3024eec98d8cfaf38c8a2b65ffb685a5b98d7b83ae54fdd34776db0"
+      ],
+      "repoHashes": []
+    },
+    {
+      "functionAlias": "UnifiedSignInLogs",
+      "status": "missingInWorkspace",
+      "stagedCount": 0,
+      "repoCount": 1,
+      "stagedPaths": [],
+      "repoPaths": [
+        "/workspaces/Sentinel-As-Code/Parsers/Security/UnifiedSignInLogs.yaml"
+      ],
+      "stagedHashes": [],
+      "repoHashes": [
+        "769e989049ad05afdcdfb9ec00a14892317076e66e57857667a6125372c32699"
+      ]
+    }
+  ]
+}
