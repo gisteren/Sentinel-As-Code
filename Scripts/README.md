@@ -1,5 +1,54 @@
 # Scripts
 
+## Export-DefenderDetections.ps1
+
+Exports existing custom detection rules from Microsoft Defender XDR using the Microsoft Graph Security API and writes them as YAML files into `DefenderCustomDetections/`.
+
+### Key Features
+
+- **Rule Extraction**: Retrieves all current custom detection rules from Defender XDR
+- **YAML Export**: Converts Graph rule objects into repository-compatible YAML format
+- **Category Mapping**: Automatically sorts exports into `Endpoint`, `Email`, `Identity`, or `General` folders
+- **Clean Export Option**: `-CleanOutput` clears existing YAML exports before writing fresh files
+- **Flat Export Option**: `-Flatten` writes all rules into a single output folder
+- **Azure Government Support**: Targets Azure Government cloud with `-IsGov`
+
+### Prerequisites
+
+- `Az.Accounts` PowerShell module
+- `powershell-yaml` PowerShell module
+- Authenticated Azure context (`Connect-AzAccount` or Azure DevOps service connection)
+- Microsoft Graph application permission: `CustomDetection.Read.All` (or `CustomDetection.ReadWrite.All`)
+
+### Parameter Reference
+
+| Parameter | Type | Required | Default | Description |
+|-----------|------|----------|---------|-------------|
+| `BasePath` | string | No | Parent of `Scripts/` | Repository root path |
+| `OutputPath` | string | No | `<BasePath>\\DefenderCustomDetections` | Export destination folder |
+| `IsGov` | switch | No | `$false` | Target Azure Government cloud |
+| `CleanOutput` | switch | No | `$false` | Remove existing YAML files in output path before export |
+| `Flatten` | switch | No | `$false` | Export all rules to one folder instead of category subfolders |
+
+### Usage Examples
+
+#### Export to Repository Folder
+```powershell
+.\Export-DefenderDetections.ps1
+```
+
+#### Replace Existing YAML Exports
+```powershell
+.\Export-DefenderDetections.ps1 -CleanOutput
+```
+
+#### Export to a Custom Folder (Flat Structure)
+```powershell
+.\Export-DefenderDetections.ps1 -OutputPath "C:\temp\defender-export" -Flatten
+```
+
+---
+
 ## Setup-ServicePrincipal.ps1
 
 One-time bootstrap script that grants the service principal all required Azure, Entra ID, and Microsoft Graph permissions needed for the pipeline to operate autonomously.
